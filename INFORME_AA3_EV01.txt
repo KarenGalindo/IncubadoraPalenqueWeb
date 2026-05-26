@@ -1,0 +1,47 @@
+Incubadora El Palenque - CODIFICACION DE MODULOS DEL SOFTWARE
+
+1. Framework seleccionado y aplicado
+
+Se aplica Bootstrap 5.3.3 como framework de interfaz web. El framework se integra en las paginas JSP del proyecto para botones, navegacion y componentes visuales. Tambien se conserva una hoja de estilos propia para mantener la identidad visual del sistema.
+
+Paginas donde se aplica:
+- login.jsp
+- menu.jsp
+- usuarios.jsp
+- usuario-form.jsp
+- modulo.jsp
+
+2. Herramientas para almacenamiento de datos
+
+El proyecto integra MySQL como motor de base de datos. La conexion se realiza desde Java con JDBC y el conector mysql-connector-j-8.0.33.jar.
+
+Archivos relacionados:
+- database/SQL_INCUBADORA_PALENQUE.sql
+- src/main/java/com/incubadoraelpalenque/conexion/ConexionBD.java
+- src/main/java/com/incubadoraelpalenque/dao/UsuarioDAO.java
+
+3. Estandar de codificacion
+
+Se usa una estructura por capas:
+- modelo: clases de datos del sistema.
+- dao: acceso a base de datos.
+- servlet: controladores web.
+- webapp: vistas JSP y recursos CSS.
+
+Convenciones aplicadas:
+- Nombres de clases en PascalCase.
+- Nombres de metodos y variables en camelCase.
+- Paquetes en minuscula.
+- Consultas SQL ejecutadas con PreparedStatement.
+- Separacion entre vista, controlador, modelo y acceso a datos.
+
+4. Comentarios en el codigo
+
+Se agregan comentarios breves en partes clave del codigo para explicar responsabilidades principales sin sobrecargar los archivos.
+
+5. Modulos codificados
+
+- Login.
+- Menu principal.
+- Usuarios: registrar, listar, editar y eliminar.
+- Pantallas base para Ventas, Inventario y Proveedores.

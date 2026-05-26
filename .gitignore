@@ -1,0 +1,5 @@
+target/
+.metadata/
+*.class
+*.war
+*.log
