@@ -1,5 +1,3 @@
 Enlace del repositorio:
 
-PENDIENTE_DE_AGREGAR_URL_DE_GITHUB
-
-Cuando subas el proyecto a GitHub, reemplaza esta linea por el enlace real del repositorio.
+https://github.com/KarenGalindo/IncubadoraPalenqueWeb
